@@ -1,0 +1,6 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Carry.manyWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Carry.exponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Carry.smallDictionaryStops' depends on axioms: [propext, Classical.choice, Quot.sound]
+55 26 (6305, 33, 6305, 64)
+57 26 (6305, 33, 6305, 64)
