@@ -8,6 +8,11 @@ Open mathematical research, formal proofs, computational discoveries, and reprod
 
 > Mathematics nobody asked for.  
 > Donated to everybody. 
+
+## A177356 · Binary rumor sequences
+
+Which starting values need a separate proof? [Our Lean reduction](rumor/README.md) narrows the question to two families by working backwards through the recurrence. Termination remains open.
+
 ## Erdős #1020 · Four disjoint teams
 
 Choose three players and list every team that includes at least one of them. No four teams on that list can be pairwise disjoint. Could a longer list still avoid four disjoint teams?

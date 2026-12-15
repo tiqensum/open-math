@@ -1,0 +1,9 @@
+namespace OMA.S_oeis_a177356
+def rumorSeq (b n z0 : Nat) : Nat → Nat
+  | 0 => z0
+  | k + 1 => (b * rumorSeq b n z0 k) % (k + 1 + n)
+end OMA.S_oeis_a177356
+namespace OMA.R_oeis_a177356_R1
+open OMA.S_oeis_a177356
+def H1 : Prop := ∀ (n z0 : Nat), 0 < z0 → z0 ≤ n → ∃ m : Nat, rumorSeq 2 n z0 m = 0
+end OMA.R_oeis_a177356_R1
