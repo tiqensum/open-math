@@ -25,7 +25,8 @@ def check(r,K):
     n=4*r+1
     used=Counter()
     gain=Counter()
-    path=Path(__file__).with_name(f'flow{r}.txt')
+    prefix="flow" if K==6 else "extra"
+    path=Path(__file__).with_name(f"{prefix}{r}.txt")
     for line in path.read_text().splitlines():
         i,b,j,c,t,w=map(int,line.split())
         assert 2<=t<=K<=r+2 and w>0
@@ -42,10 +43,15 @@ def check(r,K):
         assert 1<=i<=3 and 0<=b<2**K
         assert w<=C(3,i)*C(n-3-K,r-i-b.bit_count())
     for t in range(2,K+1):
-        assert 10000*gain[t]>=(10009 if r==8 else 10020)*(C(n-3-t,r)-(C(n-4-t,r) if t<K else 0))
+        if K==7:
+            assert gain[t]>=C(n-3-t,r)-(C(n-4-t,r) if t<K else 0)+2
+        else:
+            assert 10000*gain[t]>=(10009 if r==8 else 10020)*(C(n-3-t,r)-(C(n-4-t,r) if t<K else 0))
     print(r,'verified',dict(sorted(gain.items())))
 
 if __name__=='__main__':
     if not __debug__:raise RuntimeError('Enable assertions')
     for r in range(8,15):general(r)
-    for r in (8,9):check(r,6)
+    for r in (8,9):
+        check(r,6)
+        check(r,7)

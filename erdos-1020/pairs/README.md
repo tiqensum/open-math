@@ -72,3 +72,11 @@ Here is the verification rule for `flow8.txt` and `flow9.txt`. A row i b j c t w
 * Therefore the sum of the mean deficits of the distinct interior cells is at least x(R_t). Multiply by w and sum. The checker verifies that each cell is used at most its size and each group gets at least the claimed multiple of N_t.
 
 Run `python3 charge.py` to verify the integer certificates found by linear programming. The coupling and counting arguments are written proofs. Lean checks the abstract support and graph arguments, and Isabelle checks the profile and clique results. Neither prover is claimed to verify the entire extremal calculation.
+
+## One further split
+
+The additional certificates `extra8.txt` and `extra9.txt` use exactly the same rule with seven final positions instead of six and middle size n−10. Split the last group into t=6 and t≥7, using R_7 for the latter. Its size is C(n−10,r). Calling the refined sum L' gives
+
+    h ≥ L' + 2 sum_{t=2,...,7} x(R_t).
+
+For shifted weights L'−L=C(n−10,r)(x(R_7)−x(R_6))≥0. Both bounds apply, so one can take their maximum. This excludes assignments constant on the refined exterior groups with arbitrary interior weights. The additional two units per coefficient were requested in the search to allow rounding and have no asserted optimality.
