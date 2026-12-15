@@ -6,6 +6,8 @@ Choose three players. Listing every team that includes one of them prevents four
 
 ## Current results and scope
 
+The [support inequalities](pairs/README.md) show that all two-team tests together fail at every rank from eight onward. Three-team tests eliminate the exhibited witnesses and give a bound allowing nonuniform exterior weights at ranks eight and nine.
+
 The [four-block search](middle/FOUR.md) proves the cover bound for shifted families whose membership depends only on counts in up to four consecutive blocks, for ranks 1 through 9 and n≥4r+1. The unrestricted problem remains unresolved in this work.
 
 At 33 or 37 players, a shifted counterexample would have to differ from **every** four-block union by at least 200,001 or 1,666,667 teams respectively. This uses [adjacent layers](middle/LAYERS.md) and [three-block rounding](middle/README.md). The [fractional obstruction](trace/README.md) shows why averaged constraints alone fall short.
