@@ -8,12 +8,20 @@ Open mathematical research, formal proofs, computational discoveries, and reprod
 
 > Mathematics nobody asked for.  
 > Donated to everybody. 
+## Erdős #1020 · Four disjoint teams
 
+Choose three players and list every team that includes at least one of them. No four teams on that list can be pairwise disjoint. Could a longer list still avoid four disjoint teams?
 
+Our working argument gives two conditions that **any longer list** with this property must satisfy. They apply to every choice of three players and every group of the indicated size.
 
-**[Read the research note and run the checks](erdos-1020/README.md)**
+| Team size | Total players | Minimum teams avoiding all three players | Minimum number of teams missing within each group |
+|---|---:|---:|---:|
+| 8 | 33 or more | **841,356** | **1,266,621** per group of 31 |
+| 9 | 37 or more | **7,420,240** | **11,260,960** per group of 35 |
 
-For eight-player teams on 33 or more players, a better list than the one built around three players would need at least **467,182** teams avoiding those three. For nine-player teams on 37 or more players, it would need at least **3,281,901**. This holds for every choice of three players in our working argument. Whether a better list exists remains open in this work.
+With exactly 33 or 37 players, the [layer argument](erdos-1020/middle/LAYERS.md) raises the respective missing-team bounds to **1,361,626** and **12,171,930**.
+
+The unrestricted question remains open in this work. [Read the research note and run the checks](erdos-1020/README.md).
 
 The project includes Lean and Isabelle proofs of specific steps, Python certificate checks and pencil-and-paper arguments. AI assisted with the derivations, code and writing.
 
