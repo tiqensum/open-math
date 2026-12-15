@@ -11,6 +11,8 @@ Open mathematical research, formal proofs, computational discoveries, and reprod
 
 ## A177356 · Binary rumor sequences
 
+[How rare can the remaining cases become?](rumor/sparse/README.md) Lean checks a density bound, a branching obstruction and an exact test for pairs of finite decompositions. The four-decomposition computation now covers inputs through 100,000,001.
+
 [When do complementary paths meet?](rumor/balance/README.md) Lean reduces a sufficient condition for continuum many expansions to pairs of finite decompositions with a common last exponent.
 
 [Fixed trajectories and Erdős #261](rumor/erdos261/README.md) gives Lean proofs of two exact expansion criteria and a numerical check of finite decompositions through 100,000,001.
