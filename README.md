@@ -23,7 +23,13 @@ With exactly 33 or 37 players, the [layer argument](erdos-1020/middle/LAYERS.md)
 
 The unrestricted question remains open in this work. [Read the research note and run the checks](erdos-1020/README.md).
 
-The project includes Lean and Isabelle proofs of specific steps, Python certificate checks and pencil-and-paper arguments. AI assisted with the derivations, code and writing.
+## SO(10) · An exact 270° phase crossing
+
+[Explore the Lean proof and reproduce the build](so10-phase/README.md). For the specified inputs, the fixed-scale equations admit a solution with a CP phase of exactly 270°. The physical value remains an experimental question. This work adapts Javi López’s MIT-licensed supplement.
+
+## Verification and review
+
+The repository includes Lean and Isabelle proofs of specific steps, Python certificate checks and pencil-and-paper arguments. AI assisted with the derivations, code and writing.
 
 We welcome counterexamples, simpler arguments and independent checks. 
 Each project identifies its assumptions, what a proof assistant checked, and what remains open.
