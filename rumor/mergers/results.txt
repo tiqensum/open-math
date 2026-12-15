@@ -1,0 +1,15 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'BinaryIsolation.isolated' depends on axioms: [propext, Quot.sound]
+'BinaryIsolation.survives' depends on axioms: [propext, Quot.sound]
+'BinaryIsolation.death' does not depend on any axioms
+'BinaryIsolation.residual' depends on axioms: [propext, Quot.sound]
+'BinaryIsolation.start94' depends on axioms: [propext, Quot.sound]
+'BinaryIsolation.eventual' depends on axioms: [propext, Quot.sound]
+'BinaryIsolation.meetBeforeZero' depends on axioms: [propext, Quot.sound]
+'BinaryIsolation.freshDates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryIsolation.longIsolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddLayers.fixedDepthFails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddLayers.unboundedDelay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddLayers.leastWitness' depends on axioms: [propext, Quot.sound]
+'Carry.nonperiodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Carry.termination_iff_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
