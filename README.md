@@ -11,9 +11,11 @@ Open mathematical research, formal proofs, computational discoveries, and reprod
 
 ## A177356 · Binary rumor sequences
 
+[Fixed trajectories and Erdős #261](rumor/erdos261/README.md) gives Lean proofs of two exact expansion criteria and a numerical check of finite decompositions through 100,000,001.
+
 [Can exponential carry complexity persist?](rumor/limits/README.md) Lean verifies that all patterns of a chosen length can occur before termination and gives an exact test for each fixed start.
 
-Which starting values need a separate proof? [Our Lean reduction](rumor/descent/README.md) eliminates the edge family. Independent computations cover all binary starts through index 2,000,001. Termination remains open. [Why earlier paths cannot cover every positive trajectory](rumor/mergers/README.md) gives a Lean proof and a counterexample. [A further Lean bound](rumor/patterns/README.md) shows every infinite survivor would require exponentially many distinct carry patterns.
+Which starting values need a separate proof? [Our Lean reduction](rumor/descent/README.md) eliminates the edge family. The earlier computations cover all binary starts through index 2,000,001. Termination remains open. [Why earlier paths cannot cover every positive trajectory](rumor/mergers/README.md) gives a Lean proof and a counterexample. [A further Lean bound](rumor/patterns/README.md) shows every infinite survivor would require exponentially many distinct carry patterns.
 
 ## Erdős #1020 · Four disjoint teams
 
