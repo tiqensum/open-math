@@ -1,4 +1,6 @@
 # Binary rumor sequences above index 54
+ 
+**Superseded by the [two-hypothesis reduction](../descent/README.md), which proves H3 and removes the edge family.**
 
 This version targets [the remaining infinite binary step](https://lefttosolve.com/p/oeis-a177356.R1.H1.R1.H2) from [the split at 54](https://github.com/lefttosolve2/open-math-agents/pull/227007). The [full argument](../README.md) starts at index 1. Here induction begins at 55, so we isolate that boundary explicitly.
 

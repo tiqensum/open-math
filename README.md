@@ -11,7 +11,7 @@ Open mathematical research, formal proofs, computational discoveries, and reprod
 
 ## A177356 · Binary rumor sequences
 
-Which starting values need a separate proof? [Our Lean reduction](rumor/README.md) narrows the question to two families by working backwards through the recurrence. Termination remains open.
+Which starting values need a separate proof? [Our Lean reduction](rumor/descent/README.md) eliminates the edge family. Independent computations cover all binary starts through index 2,000,001. Termination remains open.
 
 ## Erdős #1020 · Four disjoint teams
 

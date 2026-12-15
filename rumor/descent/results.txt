@@ -1,0 +1,19 @@
+'OMA.R_oeis_a177356_R1_H1_R1_H2_R2.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddLayers.reduced' depends on axioms: [propext, Quot.sound]
+'OddLayers.simultaneous' depends on axioms: [propext, Quot.sound]
+Depth,distinct obligations,empty layers
+0,501882,0
+1,298185,739
+2,236508,739
+3,142476,780
+4,81145,833
+8,39250,889
+16,15008,991
+32,5079,1176
+64,1565,1472
+start=2000 layer=77970 survivors=0
+start=10000 layer=230267 survivors=0
+start=100000 layer=1627142 survivors=0
+start=1000000 layer=724661078 survivors=0
+remaining 1565 even 440 odd 1125 empty 1472
+absolute index 1449322158 remaining 0
