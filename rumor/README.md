@@ -25,7 +25,7 @@ The exceptional pair (1,1) hits zero in five steps. For example, when t = 21, on
 
 ## Reproduce
 
-Run `sh check.sh` with Lean 4.19.0 and Python 3. The script replaces the upstream import with [the recurrence](https://wiki.lefttosolve.com/api/decl/1168015) and binary target restated in Target.txt. Lean reports only propext, Classical.choice and Quot.sound. The candidate uses the second reduction slot because R1 already exists. Upstream compilation and acceptance are separate checks.
+Run `sh check.sh` with Lean 4.19.0 and Python 3. The script replaces the upstream import with [the recurrence](https://wiki.lefttosolve.com/api/decl/1168015) and binary target restated in Target.txt. Lean reports only propext, Classical.choice and Quot.sound. The original filename predates a check for pending submissions. The [upstream candidate](above54/README.md) instead targets the branch above 54. Upstream compilation and acceptance are separate checks.
 
 The Python audit independently enumerates the two transitions for 1 ≤ t ≤ 2000. It finds 502,000 missing representatives among 2,001,000, leaving 501,999 after the exceptional pair. It checks the classification, not termination.
 
