@@ -1,0 +1,23 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Unit.lean
+'Realization.anyWord' depends on axioms: [propext, Quot.sound]
+'Realization.stops' depends on axioms: [propext, Quot.sound]
+'Realization.allThenZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Realization.freely' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Realization.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Realization.allUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Triangle.lean
+'Carry.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Carry.budget_formula' depends on axioms: [propext, Quot.sound]
+'Carry.shorter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Carry.fitsIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sharp.lean
+'Carry.noDyadicSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Carry.noDyadicReturn' depends on axioms: [propext, Classical.choice, Quot.sound]
+Trichotomy.lean
+'Weighted.alternative_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weighted.splitTarget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weighted.continuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weighted.survivorCases' depends on axioms: [propext, Classical.choice, Quot.sound]
+Start 69, seed 1. Saw 1024 distinct 10-bit patterns by step 11177.
+Last new word 0000100110. First zero at step 12161, absolute index 12230.
