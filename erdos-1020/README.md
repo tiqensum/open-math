@@ -4,7 +4,11 @@ Research note, 15 December 2026 • Tiqen Open Mathematics • AI-assisted deriv
 
 Choose three players. Listing every team that includes one of them prevents four teams from being disjoint. How many teams would we have to add outside this list to have any chance of beating it? We give a lower bound. The global maximum remains unproved here.
 
-## Current results
+## Two necessary conditions
+
+The [complete-family exclusion](core/README.md) gives a complementary bound. At every rank r ≥ 8 and n ≥ 4r+1, a strict improvement would have to omit more than 10.8% of the teams in every group of 4r−1 players. For rank eight at least 909,633 teams must be missing from every group of 31. For rank nine at least 8,072,870 must be missing from every group of 35. These are working results with partial formal checks.
+
+### Distance from the three-player construction
 
 If a family beats the size of the list of all teams meeting a designated triple, then **for every triple** at least the following number of its teams must avoid all three players.
 

@@ -1,0 +1,2 @@
+session Core_Exclusion = HOL +
+  theories Core
