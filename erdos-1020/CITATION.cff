@@ -1,0 +1,6 @@
+cff-version: 1.2.0
+message: "Cite the specific version used and retain upstream credits."
+title: "Four disjoint teams • a local bound at ranks 8 and 9"
+authors:
+  - name: "Tiqen Open Mathematics"
+version: "0.1.0-rc.1"
