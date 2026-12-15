@@ -40,6 +40,10 @@ The unrestricted question remains open in this work. [Read the research note and
 
 [Explore 13 Lean results](order-geometry/README.md) on what an order tells us about distances and why a symmetry can rule out a canonical ranking.
 
+## Classical mechanics · Can a uniform 9-simplex balance on only one facet?
+
+Under the relative-interior test it has at least two stable facets. [Read the deduction from prior work and run two independent checks](simplex-9/README.md) covering 719 rooted trees. Lean verifies the conditional reduction.
+
 ## Verification and review
 
 The repository includes Lean and Isabelle proofs of specific steps, Python certificate checks and pencil-and-paper arguments. AI assisted with the derivations, code and writing.
