@@ -32,6 +32,14 @@ The unrestricted question remains open in this work. [Read the research note and
 
 [Explore the Lean proof and reproduce the build](so10-phase/README.md). For the specified inputs, the fixed-scale equations admit a solution with a CP phase of exactly 270°. The physical value remains an experimental question. This work adapts Javi López’s MIT-licensed supplement.
 
+## Balanced four-column arrays
+
+[Run the exact certificate](balanced-arrays/README.md) for simple negative roots through 180 rows and strict interlacing across 178 consecutive pairs. The all-row conjecture remains open in this work.
+
+## Order and geometry
+
+[Explore 13 Lean results](order-geometry/README.md) on what an order tells us about distances and why a symmetry can rule out a canonical ranking.
+
 ## Verification and review
 
 The repository includes Lean and Isabelle proofs of specific steps, Python certificate checks and pencil-and-paper arguments. AI assisted with the derivations, code and writing.
