@@ -4,7 +4,22 @@ Research note, 15 December 2026 • Tiqen Open Mathematics • AI-assisted deriv
 
 Choose three players. Listing every team that includes one of them prevents four teams from being disjoint. How many teams would we have to add outside this list to have any chance of beating it? We give a lower bound. The global maximum remains unproved here.
 
-## Two necessary conditions
+## Current results and scope
+
+The [four-block search](middle/FOUR.md) proves the cover bound for shifted families whose membership depends only on counts in up to four consecutive blocks, for ranks 1 through 9 and n≥4r+1. The unrestricted problem remains unresolved in this work.
+
+At 33 or 37 players, a shifted counterexample would have to differ from **every** four-block union by at least 200,001 or 1,666,667 teams respectively. This uses [adjacent layers](middle/LAYERS.md) and [three-block rounding](middle/README.md). The [fractional obstruction](trace/README.md) shows why averaged constraints alone fall short.
+
+| Rank | Any triple must be avoided by at least | Any group of 4r−1 must lack at least |
+|---|---:|---:|
+|8|841,356 teams|1,266,621 teams|
+|9|7,420,240 teams|11,260,960 teams|
+
+These two columns apply at all n≥4r+1 to a hypothetical strict improvement, with no symmetry assumption. At every rank r≥8 the [mixed operator test](triple/README.md) gives more than C(4r−2,r)/8 outside each triple, and the [variance test](variance/README.md) gives more than 15% missing in every group of 4r−1. At the two starting sizes the layer calculation further strengthens the missing counts to 1,361,626 and 12,171,930.
+
+For the latest work run `python3 triple/check.py`, `python3 variance/check.py`, `isabelle build -D variance`, `lean trace/Trace.lean`, `lean trace/Obstruction.lean`, `lean middle/Layers.lean` and `python3 middle/audit.py`. The four-block note includes the search commands. The formal proofs cover selected steps. The spectral calculations and combinatorial reductions require independent review.
+
+## Earlier bounds and proofs
 
 The [complete-family exclusion](core/README.md) gives a complementary bound. At every rank r ≥ 8 and n ≥ 4r+1, a strict improvement would have to omit more than 10.8% of the teams in every group of 4r−1 players. For rank eight at least 909,633 teams must be missing from every group of 31. For rank nine at least 8,072,870 must be missing from every group of 35. These are working results with partial formal checks.
 
