@@ -52,6 +52,12 @@ The unrestricted question remains open in this work. [Read the research note and
 
 Under the relative-interior test it has at least two stable facets. [Read the deduction from prior work and run two independent checks](simplex-9/README.md) covering 719 rooted trees. Lean verifies the conditional reduction.
 
+## Research status and release discipline
+
+- [Current mathematical danglers](DANGLERS.md) separates open conjectures from formalization, review and release work.
+- [Research protocol](RESEARCH_PROTOCOL.md) defines claim status, evidence lanes, closure and release packets.
+- [Project status template](templates/PROJECT_STATUS.md) gives each active project the same auditable record.
+
 ## Verification and review
 
 The repository includes Lean and Isabelle proofs of specific steps, Python certificate checks and pencil-and-paper arguments. AI assisted with the derivations, code and writing.
